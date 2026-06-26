@@ -1,0 +1,7 @@
+{
+  "name": "ptest-slow-boot",
+  "version": "1.0.0",
+  "description": "Adversarial test: ~90s startup before listening",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
